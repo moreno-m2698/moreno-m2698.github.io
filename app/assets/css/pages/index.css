@@ -76,6 +76,14 @@
   color: var(--color-text-muted);
 }
 
+.home-projects__article {
+  gap: .5rem;
+  display: flex;
+  flex-direction: column;
+  /* Without this the link stretches to full width and its underline animation spans the whole row. */
+  align-items: start;
+}
+
 /* Medium: 40rem and up */
 @media (min-width: 40rem) {
   .home-hero__description {

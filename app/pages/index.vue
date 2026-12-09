@@ -53,7 +53,7 @@ usePageSeo({ description: site.description })
         Projects
       </h2>
       <div class="home-projects__content">
-        <article>
+        <article class="home-projects__article">
           <h3>OverCaffeinated</h3>
           <p>
             A mobile and web app that is currently in development to help users track their caffeine consumption.
@@ -64,7 +64,7 @@ usePageSeo({ description: site.description })
           </p>
           <a href="https://github.com/moreno-m2698/OverCaffeinated">OverCaffeinated</a>
         </article>
-        <article>
+        <article class="home-projects__article">
           <h3>Fjords</h3>
           <p>
             A full-stack application that uses React and Java Spring Boot to read API data from the Riot Games API. Delivers a user's historic match data
@@ -72,7 +72,7 @@ usePageSeo({ description: site.description })
           </p>
           <a href="https://github.com/moreno-m2698/Fjords">Fjords</a>
         </article>
-        <article>
+        <article class="home-projects__article">
           <h3>WatchSama</h3>
           <p>
             A Discord bot originally created using Python and then rewritten to JavaScript with the assistance of AI. This application was inspired by my dear friends
