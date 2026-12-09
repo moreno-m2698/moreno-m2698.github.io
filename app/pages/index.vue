@@ -56,10 +56,10 @@ usePageSeo({ description: site.description })
         <article>
           <h3>OverCaffeinated</h3>
           <p>
-            A mobile and web app that is currently in development to help users track their caffeine consumption. 
+            A mobile and web app that is currently in development to help users track their caffeine consumption.
             As someone who loves a good cup of coffee no matter the time of day, I wanted to create an app that would allow me
-            to engage with something that I love while being responsible with how I consume it. 
-            Utilizes Expo and will eventually support React Native to allow users 
+            to engage with something that I love while being responsible with how I consume it.
+            Utilizes Expo and will eventually support React Native to allow users
             to log their caffeine consumption at their own convenience.
           </p>
           <a href="https://github.com/moreno-m2698/OverCaffeinated">OverCaffeinated</a>
@@ -67,7 +67,7 @@ usePageSeo({ description: site.description })
         <article>
           <h3>Fjords</h3>
           <p>
-            A full-stack application that uses React an Java Spring Boot to read API data from the Riot Games API. Delivers a user's historic match data
+            A full-stack application that uses React and Java Spring Boot to read API data from the Riot Games API. Delivers a user's historic match data
             and performance statistics per match.
           </p>
           <a href="https://github.com/moreno-m2698/Fjords">Fjords</a>
