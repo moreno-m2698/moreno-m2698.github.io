@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Personal portfolio site: Vue 3 + Nuxt 4, statically generated and hosted on GitHub Pages at `https://moreno-m2698.github.io/` (repo `moreno-m2698/moreno-m2698.github.io`, base URL `/`).
+Personal portfolio site: Vue 3 + Nuxt 4, statically generated and hosted on GitHub Pages at `https://michael-moreno.dev/` (custom domain set in the repo's Pages settings, no `CNAME` file; repo `moreno-m2698/moreno-m2698.github.io`, base URL `/`).
 
 ## Source documents
 

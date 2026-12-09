@@ -1,6 +1,6 @@
 # Portfolio Constitution
 
-> **Status:** v2.0.0, last amended 2026-11-07. In force.
+> **Status:** v2.0.1, last amended 2026-12-07. In force.
 > This document sets the principles for building the portfolio site. The spec (`portfolio-spec.md`) says *what* to build; this says *how decisions get made*.
 > **Precedence:** Constitution > Spec > Technical plans > Code. When they conflict, fix the lower document or amend this one.
 > **v2.0.0 in one line:** this is a one-person site built in limited time, so the principles are **goals checked when a review is asked for**, not gates that block every change (spec Q37).
@@ -106,8 +106,8 @@ Wording: **MUST** is a hard rule. **SHOULD** is the default; deviate when there'
 
 - **Host: GitHub Pages**, deployed by GitHub Actions on every push to `main` that builds successfully. The repository is **public**.
 - **Day-to-day work happens on `main`** (spec Q38). Use a short-lived branch for risky experiments, such as a redesign or a build/config change, and merge it when it looks right. No PR or check is required to merge.
-- **Address:** `https://moreno-m2698.github.io/` (repo `moreno-m2698/moreno-m2698.github.io`, base path `/`).
-- **Custom domain:** to be purchased; set up with a `CNAME` file and HTTPS enforced. Check that the github.io address redirects after the switch.
+- **Address:** `https://michael-moreno.dev/` (repo `moreno-m2698/moreno-m2698.github.io`, base path `/`).
+- **Custom domain:** `michael-moreno.dev`, registered with Squarespace (spec Q50). It is set in the repo's Pages settings, not with a `CNAME` file (GitHub ignores that file when deploying through Actions), and HTTPS is enforced (`.dev` only works over HTTPS). `www` and `moreno-m2698.github.io` redirect to it; check that they do after the switch.
 - **Limits of this host:** no custom HTTP headers (CSP lives in a `<meta>` tag), no server redirects (hence permanent slugs), no preview sites (preview locally with `pnpm generate && pnpm preview`). A static `404.html` is generated for the custom 404 page.
 
 ### Public Repository Rules

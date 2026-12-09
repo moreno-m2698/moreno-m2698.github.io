@@ -131,7 +131,7 @@ Not in scope. Any of these can come back by asking for it and moving it to §7.1
 | Browser support | Latest 2 versions of Chrome, Edge, Firefox, Safari (desktop and mobile) |
 | Analytics | **None** |
 | SEO | Basic SEO + social share tags |
-| Domain | Custom domain to be purchased; live at `moreno-m2698.github.io` until then |
+| Domain | **`michael-moreno.dev`** (Squarespace); `www` and `moreno-m2698.github.io` redirect to it (Q50) |
 | Site repository | **Public**; the portfolio is **not** listed as a project |
 
 ## 10. Decisions Log
@@ -187,3 +187,4 @@ Not in scope. Any of these can come back by asking for it and moving it to §7.1
 | Q47 | What does the theme button say? | **The theme a click switches to** ("Switch to dark theme" / "Switch to light theme"). `aria-pressed` is dropped, because a toggle button's label must not change (2026-11-11) |
 | Q48 | What goes in the site header? | **Only the theme toggle.** The site name and main navigation are removed from the header; the home page carries the navigation. Other pages have no header navigation for now (2026-11-11) |
 | Q49 | How do links look on the home page and in the footer? | **The same color as the text** (shared `.reveal-links` class in `base.css`). Touch devices always show the underline. On devices that can hover (`hover: hover` and `pointer: fine`), the underline is hidden and draws in from left to right on hover and on keyboard focus. Home page and site footer only: article and other page links keep the standard link style (2026-11-12; footer added the same day) |
+| Q50 | Which custom domain, and how is it connected? | **`michael-moreno.dev`**, registered with Squarespace, using Squarespace DNS: four GitHub A and AAAA records for the apex, `www` as a CNAME to `moreno-m2698.github.io`, and the domain verified on the GitHub account. Set in the repo's Pages settings (no `CNAME` file, because the site deploys through Actions), HTTPS enforced. `site.origin` changed to match (constitution v2.0.1, 2026-12-07) |
